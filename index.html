@@ -7,13 +7,26 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Isometra&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/nav.css">
 </head>
 <body>
  <header>   
-    <img src="img/bob.svg"  
-    alt="Blue origami figure">
-    <h1>Web Dev 1</h1>
+    <nav class="navbar">   
+        <div class="logo">
+            <img src="img/bob.svg"  
+            alt="Blue origami figure">
+        </div>
+        <h1>About me</h1>
+        <div class="navbarlinks">
+            <ul>
+                <li> <a href="#bio" class="nav-link">Biography</a></li>
+                <li> <a href="#hobbies" class="nav-link">Hobbies</a></li>
+                <li> <a href="#gallery" class="nav-link">Gallery</a></li>
+                <li> <a href="#lit" class="nav-link">Literature</a></li>
+            </ul>
+        </div>
+    </nav>
 </header>
 
  <main>
@@ -70,7 +83,13 @@
             <figcaption>Me in dc about to go out then catch a flight home</figcaption>
         </figure>
     </section>
+    <section id="video"></section>
 
+        <h2>A short Video</h2>
+
+        <iframe id="myVideo" width="560" height="315" src="https://www.youtube.com/embed/uN6zJcTvW2Y?si=5TwHNuIe_o2aKf7K" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+    </main><section>
     <article id="lit">
         <h2> Alice in Wonderland</h2>
         <div>
