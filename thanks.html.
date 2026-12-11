@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id=""thank-you">
+        <h1>Thank You!<h1>  
+        <p> Your message has been received.
+         Thank You for your interest in my braiding services!</p>
+         
+        <a href="index.html">Back to My Website</a>
+    </section>
+</body>
+</html>
+        
